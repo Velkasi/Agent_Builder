@@ -1,0 +1,9 @@
+{
+  "provider": "openai",
+  "model": "gpt-4o",
+  "base_url": "https://api.openai.com/v1",
+  "api_key": "OPENAI_API_KEY",
+  "temperature": 0,
+  "max_retries": 3,
+  "description": "Exemple de config OpenAI standard"
+}
